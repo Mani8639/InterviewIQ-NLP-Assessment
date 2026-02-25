@@ -1,0 +1,241 @@
+question,answer,technical_score,depth_score,clarity_score,keyword_score,grammar_score,confidence_score,total_score,label
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,3,2,1,1,1,11,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",4,2,2,1,1,1,11,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,3,1,1,1,1,10,Medium
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,2,2,1,2,2,12,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",4,2,1,1,1,1,10,Medium
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,2,1,1,1,1,9,Medium
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,3,1,1,2,2,12,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",4,3,1,1,1,2,12,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,3,2,1,2,1,12,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",4,3,1,1,1,1,11,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,2,2,1,1,2,11,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,3,1,1,2,2,12,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,3,2,1,2,2,13,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",4,2,2,1,1,1,11,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",4,2,2,1,2,1,12,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",4,2,1,1,2,1,11,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",4,3,1,1,1,2,12,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",4,3,2,1,1,2,13,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,2,1,1,2,2,11,High
+What is overfitting?,"Overfitting occurs when a model learns noise and specific patterns in training data, leading to poor generalization on unseen data. It can be reduced using regularization and cross-validation.",3,2,1,1,1,2,10,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,2,2,2,0,1,1,8,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,1,1,0,2,0,7,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,2,2,1,2,0,10,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,1,2,1,2,0,9,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,2,2,2,0,1,0,7,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,1,1,1,1,0,7,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,2,1,1,1,1,1,7,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,2,2,1,2,0,10,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,2,2,0,1,0,8,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,2,2,1,0,1,0,6,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,2,2,1,1,1,0,7,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,1,1,0,2,0,7,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,1,2,0,2,1,9,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,2,2,0,2,0,9,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,1,1,1,1,0,7,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,2,1,2,1,2,0,8,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,2,1,2,1,1,1,8,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,2,2,2,0,1,1,8,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,2,1,0,1,1,8,Medium
+What is overfitting?,Overfitting happens when model performs well on training data but poorly on test data.,3,1,2,1,1,0,8,Medium
+What is overfitting?,Overfitting means the model is wrong.,0,0,1,0,1,0,2,Low
+What is overfitting?,Overfitting means the model is wrong.,0,1,0,0,0,0,1,Low
+What is overfitting?,Overfitting means the model is wrong.,0,0,0,0,0,0,0,Low
+What is overfitting?,Overfitting means the model is wrong.,0,1,1,0,1,0,3,Low
+What is overfitting?,Overfitting means the model is wrong.,0,1,1,0,0,0,2,Low
+What is overfitting?,Overfitting means the model is wrong.,1,0,1,0,0,0,2,Low
+What is overfitting?,Overfitting means the model is wrong.,0,1,0,0,1,0,2,Low
+What is overfitting?,Overfitting means the model is wrong.,1,1,0,0,1,0,3,Low
+What is overfitting?,Overfitting means the model is wrong.,1,1,0,0,0,0,2,Low
+What is overfitting?,Overfitting means the model is wrong.,1,1,1,0,1,0,4,Low
+What is overfitting?,Overfitting means the model is wrong.,0,1,0,0,1,0,2,Low
+What is overfitting?,Overfitting means the model is wrong.,0,1,1,0,0,0,2,Low
+What is overfitting?,Overfitting means the model is wrong.,1,1,0,0,1,0,3,Low
+What is overfitting?,Overfitting means the model is wrong.,0,0,1,0,0,0,1,Low
+What is overfitting?,Overfitting means the model is wrong.,0,0,0,0,0,0,0,Low
+What is overfitting?,Overfitting means the model is wrong.,0,0,0,0,0,0,0,Low
+What is overfitting?,Overfitting means the model is wrong.,1,1,0,0,1,0,3,Low
+What is overfitting?,Overfitting means the model is wrong.,1,1,0,0,1,0,3,Low
+What is overfitting?,Overfitting means the model is wrong.,0,0,0,0,1,0,1,Low
+What is overfitting?,Overfitting means the model is wrong.,1,1,1,0,0,0,3,Low
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,3,2,1,1,1,12,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,3,3,1,1,2,2,12,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,2,2,1,1,2,12,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,2,1,1,1,2,11,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,3,3,2,1,2,2,13,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,3,3,1,1,2,2,12,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,2,1,1,2,2,12,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,3,2,2,1,2,2,12,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,2,1,1,1,1,10,Medium
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,3,1,1,2,2,13,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,3,2,1,1,2,13,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,3,2,1,1,1,2,10,Medium
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,3,2,2,1,2,2,12,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,2,1,1,1,2,11,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,3,2,1,1,2,2,11,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,3,1,1,1,1,11,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,2,2,1,1,1,11,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,3,1,1,1,1,11,High
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,3,2,1,1,1,2,10,Medium
+Explain p-value.,P-value is the probability of obtaining results at least as extreme as observed assuming the null hypothesis is true. It helps determine statistical significance.,4,3,1,1,1,1,11,High
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,1,0,2,1,8,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,3,1,1,1,2,1,9,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,1,1,2,1,9,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,3,1,1,0,1,1,7,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,2,0,2,1,9,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,2,0,2,0,8,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,3,2,2,0,1,1,9,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,2,0,2,1,9,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,1,1,1,0,7,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,3,1,1,1,2,0,8,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,1,1,2,1,9,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,3,1,2,0,1,0,7,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,1,2,1,2,1,9,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,1,1,1,0,7,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,3,2,2,1,1,1,10,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,3,1,1,1,2,0,8,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,2,1,2,1,10,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,1,1,1,1,8,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,2,2,1,2,0,9,Medium
+Explain p-value.,P-value tells probability under null hypothesis.,2,1,1,0,1,1,6,Medium
+Explain p-value.,P-value is some statistical value.,0,0,1,0,1,0,2,Low
+Explain p-value.,P-value is some statistical value.,1,0,1,0,1,0,3,Low
+Explain p-value.,P-value is some statistical value.,1,0,1,0,1,0,3,Low
+Explain p-value.,P-value is some statistical value.,1,1,1,0,1,0,4,Low
+Explain p-value.,P-value is some statistical value.,0,0,1,0,1,0,2,Low
+Explain p-value.,P-value is some statistical value.,0,1,1,0,0,0,2,Low
+Explain p-value.,P-value is some statistical value.,1,1,1,0,0,0,3,Low
+Explain p-value.,P-value is some statistical value.,1,0,0,0,1,0,2,Low
+Explain p-value.,P-value is some statistical value.,1,0,0,0,1,0,2,Low
+Explain p-value.,P-value is some statistical value.,1,1,0,0,1,0,3,Low
+Explain p-value.,P-value is some statistical value.,0,1,0,0,0,0,1,Low
+Explain p-value.,P-value is some statistical value.,0,1,1,0,0,0,2,Low
+Explain p-value.,P-value is some statistical value.,1,1,0,0,1,0,3,Low
+Explain p-value.,P-value is some statistical value.,1,1,0,0,0,0,2,Low
+Explain p-value.,P-value is some statistical value.,0,0,0,0,0,0,0,Low
+Explain p-value.,P-value is some statistical value.,1,1,0,0,1,0,3,Low
+Explain p-value.,P-value is some statistical value.,1,0,0,0,1,0,2,Low
+Explain p-value.,P-value is some statistical value.,1,0,1,0,0,0,2,Low
+Explain p-value.,P-value is some statistical value.,1,0,0,0,1,0,2,Low
+Explain p-value.,P-value is some statistical value.,0,1,1,0,0,0,2,Low
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,2,1,1,2,2,11,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,4,3,2,1,2,2,14,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,2,1,1,2,1,10,Medium
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,4,3,1,1,1,1,11,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,2,2,1,2,1,11,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,3,1,1,1,2,11,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,2,1,1,2,1,10,Medium
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,4,2,2,1,1,1,11,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,3,2,1,2,1,12,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,4,3,1,1,2,2,13,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,2,1,1,1,1,9,Medium
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,4,2,2,1,2,1,12,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,4,3,2,1,1,2,13,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,4,3,2,1,2,1,13,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,4,2,1,1,1,2,11,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,2,1,1,2,1,10,Medium
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,4,2,2,1,2,2,13,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,3,2,1,1,1,11,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,2,1,1,2,2,11,High
+What is gradient descent?,Gradient descent is an iterative optimization algorithm that minimizes loss by updating parameters in direction of negative gradient.,3,3,1,1,1,1,10,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,3,2,1,1,2,1,10,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,3,2,1,0,1,1,8,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,3,1,2,0,2,1,9,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,2,2,1,2,0,9,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,2,1,0,1,1,7,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,2,2,0,1,1,8,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,2,2,0,2,0,8,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,3,1,1,0,1,1,7,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,3,1,1,1,2,1,9,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,1,2,1,1,0,7,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,1,1,1,1,0,6,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,1,1,1,1,0,6,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,2,1,1,1,0,7,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,3,2,1,0,1,1,8,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,3,1,2,0,1,1,8,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,2,1,1,1,1,8,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,3,2,2,1,1,1,10,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,1,2,0,2,1,8,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,2,1,1,0,2,1,7,Medium
+What is gradient descent?,Gradient descent reduces error step by step.,3,2,1,0,1,0,7,Medium
+What is gradient descent?,It decreases loss.,1,0,1,0,1,0,3,Low
+What is gradient descent?,It decreases loss.,1,1,0,0,1,0,3,Low
+What is gradient descent?,It decreases loss.,0,0,1,0,1,0,2,Low
+What is gradient descent?,It decreases loss.,1,1,0,0,1,0,3,Low
+What is gradient descent?,It decreases loss.,0,0,1,0,1,0,2,Low
+What is gradient descent?,It decreases loss.,1,1,1,0,1,0,4,Low
+What is gradient descent?,It decreases loss.,0,1,1,0,1,0,3,Low
+What is gradient descent?,It decreases loss.,1,1,0,0,0,0,2,Low
+What is gradient descent?,It decreases loss.,0,0,0,0,0,0,0,Low
+What is gradient descent?,It decreases loss.,1,1,0,0,1,0,3,Low
+What is gradient descent?,It decreases loss.,0,1,0,0,0,0,1,Low
+What is gradient descent?,It decreases loss.,0,0,1,0,1,0,2,Low
+What is gradient descent?,It decreases loss.,0,1,0,0,0,0,1,Low
+What is gradient descent?,It decreases loss.,1,0,0,0,0,0,1,Low
+What is gradient descent?,It decreases loss.,1,1,1,0,0,0,3,Low
+What is gradient descent?,It decreases loss.,0,0,0,0,0,0,0,Low
+What is gradient descent?,It decreases loss.,0,1,1,0,0,0,2,Low
+What is gradient descent?,It decreases loss.,0,1,0,0,0,0,1,Low
+What is gradient descent?,It decreases loss.,1,0,0,0,1,0,2,Low
+What is gradient descent?,It decreases loss.,0,0,1,0,1,0,2,Low
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,4,3,2,1,1,2,13,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,3,1,1,2,2,12,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,4,2,2,1,2,2,13,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,3,1,1,2,1,11,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,4,3,1,1,2,1,12,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,2,1,1,1,2,10,Medium
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,4,3,1,1,2,1,12,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,2,2,1,1,2,11,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,4,2,1,1,1,2,11,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,3,2,1,2,2,13,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,4,3,1,1,2,2,13,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,3,2,1,1,2,12,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,4,3,1,1,2,1,12,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,3,2,1,2,2,13,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,2,1,1,1,1,9,Medium
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,4,3,2,1,1,2,13,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,4,2,2,1,1,1,11,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,2,1,1,1,2,10,Medium
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,3,1,1,1,2,11,High
+What is TF-IDF?,TF-IDF is a statistical measure that evaluates importance of a word in a document relative to corpus by combining term frequency and inverse document frequency.,3,2,1,1,2,1,10,Medium
+What is TF-IDF?,TF-IDF measures word importance.,2,1,2,1,1,1,8,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,2,2,0,1,0,8,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,1,1,0,2,0,7,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,1,2,0,1,0,7,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,2,1,0,2,1,9,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,2,2,1,2,1,11,High
+What is TF-IDF?,TF-IDF measures word importance.,2,2,1,1,2,1,9,Medium
+What is TF-IDF?,TF-IDF measures word importance.,2,1,2,1,1,1,8,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,1,1,1,1,1,8,Medium
+What is TF-IDF?,TF-IDF measures word importance.,2,2,2,1,2,0,9,Medium
+What is TF-IDF?,TF-IDF measures word importance.,2,2,2,1,2,1,10,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,1,1,1,2,1,9,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,2,2,0,1,1,9,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,1,1,1,1,1,8,Medium
+What is TF-IDF?,TF-IDF measures word importance.,2,2,2,1,1,1,9,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,1,1,1,2,0,8,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,1,2,0,1,0,7,Medium
+What is TF-IDF?,TF-IDF measures word importance.,3,2,1,1,1,1,9,Medium
+What is TF-IDF?,TF-IDF measures word importance.,2,1,1,1,2,0,7,Medium
+What is TF-IDF?,TF-IDF measures word importance.,2,1,2,0,1,0,6,Medium
+What is TF-IDF?,It counts words.,0,0,1,0,0,0,1,Low
+What is TF-IDF?,It counts words.,0,0,0,0,1,0,1,Low
+What is TF-IDF?,It counts words.,1,0,1,0,1,0,3,Low
+What is TF-IDF?,It counts words.,0,0,0,0,0,0,0,Low
+What is TF-IDF?,It counts words.,0,1,1,0,0,0,2,Low
+What is TF-IDF?,It counts words.,1,1,1,0,1,0,4,Low
+What is TF-IDF?,It counts words.,1,1,0,0,0,0,2,Low
+What is TF-IDF?,It counts words.,0,1,1,0,0,0,2,Low
+What is TF-IDF?,It counts words.,0,1,1,0,1,0,3,Low
+What is TF-IDF?,It counts words.,1,0,0,0,0,0,1,Low
+What is TF-IDF?,It counts words.,0,1,1,0,1,0,3,Low
+What is TF-IDF?,It counts words.,1,0,0,0,0,0,1,Low
+What is TF-IDF?,It counts words.,1,1,1,0,0,0,3,Low
+What is TF-IDF?,It counts words.,1,0,1,0,0,0,2,Low
+What is TF-IDF?,It counts words.,0,0,0,0,0,0,0,Low
+What is TF-IDF?,It counts words.,1,0,1,0,0,0,2,Low
+What is TF-IDF?,It counts words.,0,0,0,0,1,0,1,Low
+What is TF-IDF?,It counts words.,0,0,1,0,0,0,1,Low
+What is TF-IDF?,It counts words.,0,0,1,0,0,0,1,Low
+What is TF-IDF?,It counts words.,1,0,1,0,1,0,3,Low
